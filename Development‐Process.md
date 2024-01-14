@@ -66,23 +66,23 @@ Ferramentas que podem apoiar neste processo:
 
 1 - Para Brainstorming e Geração de Ideias:
 
-Miro ou Trello: Para organizar e visualizar ideias em quadros colaborativos.
-MindMeister: Para mind mapping e visualização de conceitos.
+* **Miro ou Trello:** Para organizar e visualizar ideias em quadros colaborativos.
+* **MindMeister:** Para mind mapping e visualização de conceitos.
 
 2 - Para Pesquisa de Mercado:
 
-Google Trends e SEMrush: Para análises de tendências e palavras-chave.
-SurveyMonkey ou Google Forms: Para pesquisas e questionários.
+* **Google Trends e SEMrush:** Para análises de tendências e palavras-chave.
+* **SurveyMonkey ou Google Forms:** Para pesquisas e questionários.
 
 3 - Para Análise e Priorização de Ideias:
 
-SWOT Analysis Tools: Para avaliar forças, fraquezas, oportunidades e ameaças.
-Matriz de Priorização: Como a matriz Eisenhower para avaliar a importância e urgência das ideias.
+* **SWOT Analysis Tools:** Para avaliar forças, fraquezas, oportunidades e ameaças.
+* **Matriz de Priorização:** Como a matriz Eisenhower para avaliar a importância e urgência das ideias.
 
 4 - Para Visualização de Conceitos:
 
-Sketch ou Adobe XD: Para wireframes e protótipos iniciais.
-InVision: Para criar mockups interativos.
+* **Sketch ou Adobe XD:** Para wireframes e protótipos iniciais.
+* **InVision:** Para criar mockups interativos.
 
 ### 2. Planejamento e Análise de Requisitos Detalhada
 Envolve a coleta e análise detalhada dos requisitos dos stakeholders. Os requisitos funcionais e não funcionais são documentados para formar a base do projeto.

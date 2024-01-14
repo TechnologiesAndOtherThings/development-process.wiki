@@ -41,8 +41,13 @@ graph TD
 Nesta fase inicial, ideias são geradas e conceitos preliminares são explorados. É um momento crucial para entender as necessidades do projeto e definir objetivos claros.
 
 Neste passo, é fundamental identificar as necessidades e problemas que o software atende:
-- Identificar o problema ou necessidade que o software pretende resolver, o que pode ter vindo de feedback de usuário, análise de mercado, inovações tecnológicas ou necessidades internas da organização.
-- Realizar uma pesquisa de mercado ou na companhia para entender as necessidades dos usuários e identificar as lacunas nos produtos existentes, incluindo análise de concorrentes, tendências de mercado e potencial de mercado.
+- Identifique o problema ou necessidade que o software pretende resolver, o que pode ter vindo de feedback de usuário, análise de mercado, inovações tecnológicas ou necessidades internas da organização.
+- Inicie com uma compreensão clara do problema ou necessidade que o software visa resolver.
+- Use sessões de brainstorming para explorar diferentes abordagens e soluções.
+- Utilize técnicas como o "5 Porquês" para chegar à raiz do problema.
+- Realize uma pesquisa de mercado ou na companhia para entender as necessidades dos usuários e identificar as lacunas nos produtos existentes, incluindo análise de concorrentes, tendências de mercado e potencial de mercado.
+- Inclua análises de tendências de mercado, concorrentes e potencial de mercado.
+- Priorize ideias baseadas em critérios como valor para o usuário, alinhamento com os objetivos de negócios e inovação.
 
 Também é importante, neste momento, reservar um tempo para a geração de ideias, que pode ser feito de algumas formas:
 - Realizando sessões de brainstorming com a equipe e stakeholders. Podem ser incluídos usuários, se possível, gerando uma ampla variedade de ideias, mesmo que não sejam utilizadas, sem julgamentos ou críticas, apenas colocando à mesa.
@@ -57,6 +62,27 @@ Definir o conceito da aplicação:
 - Transformar a ideia selecionada em um conceito claro. Isso deve incluir a definição de funcionalidades chave, público-alvo, objetivos do software e como ele se diferencia de produtos existentes.
 - Criar storyboards ou wireframes para visualizar o conceito do software. Isso ajuda a entender o fluxo do usuário e as funcionalidades principais.
 
+Ferramentas que podem apoiar neste processo:
+
+1 - Para Brainstorming e Geração de Ideias:
+
+Miro ou Trello: Para organizar e visualizar ideias em quadros colaborativos.
+MindMeister: Para mind mapping e visualização de conceitos.
+
+2 - Para Pesquisa de Mercado:
+
+Google Trends e SEMrush: Para análises de tendências e palavras-chave.
+SurveyMonkey ou Google Forms: Para pesquisas e questionários.
+
+3 - Para Análise e Priorização de Ideias:
+
+SWOT Analysis Tools: Para avaliar forças, fraquezas, oportunidades e ameaças.
+Matriz de Priorização: Como a matriz Eisenhower para avaliar a importância e urgência das ideias.
+
+4 - Para Visualização de Conceitos:
+
+Sketch ou Adobe XD: Para wireframes e protótipos iniciais.
+InVision: Para criar mockups interativos.
 
 ### 2. Planejamento e Análise de Requisitos Detalhada
 Envolve a coleta e análise detalhada dos requisitos dos stakeholders. Os requisitos funcionais e não funcionais são documentados para formar a base do projeto.

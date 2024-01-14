@@ -84,6 +84,8 @@ Ferramentas que podem apoiar neste processo:
 * **Sketch ou Adobe XD:** Para wireframes e protótipos iniciais.
 * **InVision:** Para criar mockups interativos.
 
+Lembre-se, cada projeto é único e pode exigir ajustes específicos nestas etapas. A chave é manter a flexibilidade e estar aberto a adaptar o processo conforme necessário para atender às exigências e características únicas de cada projeto.
+
 ### 2. Planejamento e Análise de Requisitos Detalhada
 Envolve a coleta e análise detalhada dos requisitos dos stakeholders. Os requisitos funcionais e não funcionais são documentados para formar a base do projeto.
 

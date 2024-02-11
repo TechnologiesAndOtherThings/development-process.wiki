@@ -341,7 +341,7 @@ Revise e Reajuste: Desta forma você assegura que a modelagem de ameaça permane
 - Ajuste continuamente modificando a abordagem de segurança conforme necessário para abordar novas ameaças ou mudanças tecnológicas.
 
 ### 5. Desenvolvimento e Codificação
-Onde a codificação do software acontece. Aplicamos a metodologia TDD para garantir que o código seja robusto e testável desde o início.
+Onde a codificação do software acontece. Aplicamos a metodologia TDD para garantir que o código seja robusto e testável desde o início. A metodologia do TDD consiste em apresentar testes antes da codificação. Os testes não precisam ser necessariamente automatizados, mas idealmente encaixam-se nas seguintes categorias:
 
 #### TDD para Testes Unitários
 Testes unitários são escritos antes do código para validar cada parte isoladamente.
